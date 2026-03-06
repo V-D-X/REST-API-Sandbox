@@ -33,8 +33,9 @@ Get the project running locally:
 2. Clone your fork in VS Code
 3. Open the project folder in VS Code
 4. Start it with the **Live Server** extension for VS Code (by Ritwick Dey)
-5. Open the app in your browser
-6. Pick a request from the dropdown, and click **Run**
+   - or run `python -m http.server` in the project root if you're not using vscode.
+6. Open the app in your browser
+7. Pick a request from the dropdown, and click **Run**
 
 Need a quick Git or GitHub refresher?
 
